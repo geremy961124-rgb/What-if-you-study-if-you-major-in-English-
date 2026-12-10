@@ -1,0 +1,31 @@
+{
+  "name": "english-major-simulator",
+  "private": true,
+  "version": "1.0.0",
+  "description": "英語系模擬器 — What if you study, if you major in English? 國立彰化師範大學英語學系互動式校園生活與課程模擬遊戲。",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port=3000 --host",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@types/three": "^0.187.0",
+    "lucide-react": "^0.546.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.1",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.0"
+  }
+}
